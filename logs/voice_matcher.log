@@ -1,0 +1,219 @@
+2025-05-07 21:44:27,546 - utils - INFO - Initialized VoiceEncoder
+2025-05-07 21:45:17,044 - utils - INFO - Started recording
+2025-05-07 21:45:20,115 - utils - INFO - Stopped recording
+2025-05-07 21:45:55,584 - utils - INFO - Successfully extracted voice embedding
+2025-05-07 21:45:55,586 - utils - INFO - Saved embedding to C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-05-07 21:45:55,588 - utils - INFO - Saved users data
+2025-05-07 21:45:55,589 - utils - INFO - Added new user: bharat
+2025-05-07 21:46:50,104 - utils - INFO - Started recording
+2025-05-07 21:46:53,165 - utils - INFO - Stopped recording
+2025-05-07 21:46:53,247 - utils - INFO - Successfully extracted voice embedding
+2025-05-07 21:46:53,259 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-05-07 21:46:53,259 - utils - INFO - Verification result for bharat: Match (similarity: 0.85)
+2025-05-07 21:47:13,468 - utils - INFO - Started recording
+2025-05-07 21:47:16,528 - utils - INFO - Stopped recording
+2025-05-07 21:47:16,601 - utils - INFO - Successfully extracted voice embedding
+2025-05-07 21:47:16,602 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-05-07 21:47:16,602 - utils - INFO - Identified speaker: bharat (similarity: 0.79)
+2025-05-07 21:48:08,261 - utils - INFO - Started recording
+2025-05-07 21:48:11,326 - utils - INFO - Stopped recording
+2025-05-07 21:48:11,439 - utils - INFO - Successfully extracted voice embedding
+2025-05-07 21:48:11,440 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-05-07 21:48:11,440 - utils - INFO - No matching speaker found
+2025-05-07 21:48:31,780 - utils - INFO - Started recording
+2025-05-07 21:48:34,837 - utils - INFO - Stopped recording
+2025-05-07 21:48:34,908 - utils - INFO - Successfully extracted voice embedding
+2025-05-07 21:48:34,909 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-05-07 21:48:34,909 - utils - INFO - No matching speaker found
+2025-05-07 21:48:42,509 - utils - INFO - Started recording
+2025-05-07 21:48:45,568 - utils - INFO - Stopped recording
+2025-05-07 21:48:45,638 - utils - INFO - Successfully extracted voice embedding
+2025-05-07 21:48:45,638 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-05-07 21:48:45,639 - utils - INFO - Identified speaker: bharat (similarity: 0.76)
+2025-05-07 21:48:58,979 - utils - INFO - Started recording
+2025-05-07 21:49:02,037 - utils - INFO - Stopped recording
+2025-05-07 21:49:02,111 - utils - INFO - Successfully extracted voice embedding
+2025-05-07 21:49:02,112 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-05-07 21:49:02,112 - utils - INFO - No matching speaker found
+2025-05-07 21:49:20,988 - utils - INFO - Started recording
+2025-05-07 21:49:24,036 - utils - INFO - Stopped recording
+2025-05-07 21:49:24,837 - utils - INFO - Successfully extracted voice embedding
+2025-05-07 21:49:24,838 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-05-07 21:49:24,838 - utils - INFO - Identified speaker: bharat (similarity: 0.77)
+2025-05-08 17:34:24,651 - utils - INFO - Initialized VoiceEncoder
+2025-05-08 17:36:24,275 - utils - INFO - Started recording
+2025-05-08 17:36:27,330 - utils - INFO - Stopped recording
+2025-05-08 17:36:44,705 - utils - INFO - Successfully extracted voice embedding
+2025-05-08 17:36:44,706 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-05-08 17:36:44,706 - utils - INFO - No matching speaker found
+2025-05-08 17:36:54,605 - utils - INFO - Started recording
+2025-05-08 17:36:57,660 - utils - INFO - Stopped recording
+2025-05-08 17:36:57,727 - utils - INFO - Successfully extracted voice embedding
+2025-05-08 17:36:57,728 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-05-08 17:36:57,728 - utils - INFO - Identified speaker: bharat (similarity: 0.77)
+2025-05-08 17:37:06,703 - utils - INFO - Started recording
+2025-05-08 17:37:09,754 - utils - INFO - Stopped recording
+2025-05-08 17:37:09,821 - utils - INFO - Successfully extracted voice embedding
+2025-05-08 17:37:09,822 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-05-08 17:37:09,822 - utils - INFO - Identified speaker: bharat (similarity: 0.78)
+2025-05-08 17:37:22,069 - utils - INFO - Started recording
+2025-05-08 17:37:25,128 - utils - INFO - Stopped recording
+2025-05-08 17:37:25,197 - utils - INFO - Successfully extracted voice embedding
+2025-05-08 17:37:25,198 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-05-08 17:37:25,198 - utils - INFO - Identified speaker: bharat (similarity: 0.81)
+2025-05-08 17:37:32,686 - utils - INFO - Started recording
+2025-05-08 17:37:35,741 - utils - INFO - Stopped recording
+2025-05-08 17:37:35,807 - utils - INFO - Successfully extracted voice embedding
+2025-05-08 17:37:35,808 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-05-08 17:37:35,809 - utils - INFO - Identified speaker: bharat (similarity: 0.77)
+2025-05-08 17:37:55,301 - utils - INFO - Started recording
+2025-05-08 17:37:58,362 - utils - INFO - Stopped recording
+2025-05-08 17:37:58,428 - utils - INFO - Successfully extracted voice embedding
+2025-05-08 17:37:58,429 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-05-08 17:37:58,429 - utils - INFO - No matching speaker found
+2025-05-08 17:38:46,408 - utils - INFO - Started recording
+2025-05-08 17:38:49,463 - utils - INFO - Stopped recording
+2025-05-08 17:38:49,527 - utils - INFO - Successfully extracted voice embedding
+2025-05-08 17:38:49,529 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-05-08 17:38:49,529 - utils - INFO - No matching speaker found
+2025-06-23 18:00:13,001 - utils - INFO - Initialized VoiceEncoder
+2025-07-07 08:35:25,381 - utils - INFO - Initialized VoiceEncoder
+2025-07-07 08:35:57,121 - utils - INFO - Started recording
+2025-07-07 08:36:00,174 - utils - INFO - Stopped recording
+2025-07-07 08:36:17,897 - utils - INFO - Successfully extracted voice embedding
+2025-07-07 08:36:17,904 - utils - INFO - Saved embedding to C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-07 08:36:17,906 - utils - INFO - Saved users data
+2025-07-07 08:36:17,906 - utils - INFO - Added new user: jugal
+2025-07-07 08:36:43,664 - utils - INFO - Started recording
+2025-07-07 08:36:46,700 - utils - INFO - Stopped recording
+2025-07-07 08:36:46,854 - utils - INFO - Successfully extracted voice embedding
+2025-07-07 08:36:46,871 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-07 08:36:46,886 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-07 08:36:46,887 - utils - INFO - Identified speaker: jugal (similarity: 1.00)
+2025-07-07 08:36:56,226 - utils - INFO - Started recording
+2025-07-07 08:36:59,271 - utils - INFO - Stopped recording
+2025-07-07 08:36:59,386 - utils - INFO - Successfully extracted voice embedding
+2025-07-07 08:36:59,386 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-07 08:36:59,387 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-07 08:37:00,276 - utils - INFO - Identified speaker: jugal (similarity: 1.00)
+2025-07-07 08:37:22,388 - utils - INFO - Started recording
+2025-07-07 08:37:25,444 - utils - INFO - Stopped recording
+2025-07-07 08:37:25,533 - utils - INFO - Successfully extracted voice embedding
+2025-07-07 08:37:25,535 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-07 08:37:25,535 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-07 08:37:25,536 - utils - INFO - Identified speaker: jugal (similarity: 1.00)
+2025-07-07 08:38:05,876 - utils - INFO - Started recording
+2025-07-07 08:38:08,935 - utils - INFO - Stopped recording
+2025-07-07 08:38:09,019 - utils - INFO - Successfully extracted voice embedding
+2025-07-07 08:38:09,020 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-07 08:38:09,021 - utils - INFO - Verification result for bharat: No match (similarity: 0.60)
+2025-07-11 20:58:39,782 - utils - INFO - Initialized VoiceEncoder
+2025-07-11 20:59:05,719 - utils - INFO - Started recording
+2025-07-11 20:59:08,767 - utils - INFO - Stopped recording
+2025-07-11 20:59:23,388 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 20:59:23,406 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-11 20:59:23,421 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 20:59:23,422 - utils - INFO - Identified speaker: bharat (similarity: 0.82)
+2025-07-11 20:59:36,539 - utils - INFO - Started recording
+2025-07-11 20:59:39,834 - utils - INFO - Stopped recording
+2025-07-11 20:59:40,090 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 20:59:40,091 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-11 20:59:40,093 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 20:59:40,094 - utils - INFO - Identified speaker: bharat (similarity: 0.86)
+2025-07-11 20:59:52,211 - utils - INFO - Started recording
+2025-07-11 20:59:55,276 - utils - INFO - Stopped recording
+2025-07-11 20:59:55,373 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 20:59:55,374 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-11 20:59:55,375 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 20:59:55,375 - utils - INFO - Identified speaker: bharat (similarity: 0.85)
+2025-07-11 21:00:13,253 - utils - INFO - Started recording
+2025-07-11 21:00:16,291 - utils - INFO - Stopped recording
+2025-07-11 21:00:16,377 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 21:00:16,378 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 21:00:16,378 - utils - INFO - Verification result for jugal: No match (similarity: 0.63)
+2025-07-11 21:00:29,965 - utils - INFO - Started recording
+2025-07-11 21:00:33,024 - utils - INFO - Stopped recording
+2025-07-11 21:00:33,106 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 21:00:33,107 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-11 21:00:33,109 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 21:00:33,109 - utils - INFO - Identified speaker: bharat (similarity: 0.89)
+2025-07-11 21:02:23,370 - utils - INFO - Saved users data
+2025-07-11 21:02:23,371 - utils - INFO - Removed user: bharat
+2025-07-11 21:02:37,398 - utils - INFO - Started recording
+2025-07-11 21:02:40,437 - utils - INFO - Stopped recording
+2025-07-11 21:02:40,512 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 21:02:40,513 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 21:02:40,514 - utils - INFO - No matching speaker found
+2025-07-11 21:03:10,238 - utils - INFO - Started recording
+2025-07-11 21:03:13,287 - utils - INFO - Stopped recording
+2025-07-11 21:03:13,367 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 21:03:13,368 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 21:03:13,368 - utils - INFO - No matching speaker found
+2025-07-11 21:03:26,651 - utils - INFO - Started recording
+2025-07-11 21:03:29,707 - utils - INFO - Stopped recording
+2025-07-11 21:03:29,767 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 21:03:29,776 - utils - INFO - Saved embedding to C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-11 21:03:29,777 - utils - INFO - Saved users data
+2025-07-11 21:03:29,777 - utils - INFO - Added new user: bharat
+2025-07-11 21:03:40,270 - utils - INFO - Started recording
+2025-07-11 21:03:43,326 - utils - INFO - Stopped recording
+2025-07-11 21:03:43,406 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 21:03:43,407 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 21:03:43,419 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-11 21:03:43,419 - utils - INFO - Identified speaker: bharat (similarity: 0.89)
+2025-07-11 21:03:54,659 - utils - INFO - Started recording
+2025-07-11 21:03:57,715 - utils - INFO - Stopped recording
+2025-07-11 21:03:57,782 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 21:03:57,782 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 21:03:57,783 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-11 21:03:57,784 - utils - INFO - Identified speaker: bharat (similarity: 0.93)
+2025-07-11 21:04:10,225 - utils - INFO - Started recording
+2025-07-11 21:04:13,284 - utils - INFO - Stopped recording
+2025-07-11 21:04:13,360 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 21:04:13,361 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 21:04:13,362 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-11 21:04:13,362 - utils - INFO - Identified speaker: bharat (similarity: 0.89)
+2025-07-11 21:04:19,683 - utils - INFO - Started recording
+2025-07-11 21:04:22,742 - utils - INFO - Stopped recording
+2025-07-11 21:04:22,815 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 21:04:22,815 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 21:04:22,816 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-11 21:04:22,816 - utils - INFO - Identified speaker: bharat (similarity: 0.90)
+2025-07-11 21:04:30,496 - utils - INFO - Started recording
+2025-07-11 21:04:33,552 - utils - INFO - Stopped recording
+2025-07-11 21:04:33,618 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 21:04:33,619 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 21:04:33,620 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-11 21:04:33,620 - utils - INFO - Identified speaker: bharat (similarity: 0.92)
+2025-07-11 21:04:52,390 - utils - INFO - Saved users data
+2025-07-11 21:04:52,391 - utils - INFO - Removed user: bharat
+2025-07-11 21:04:58,561 - utils - INFO - Started recording
+2025-07-11 21:05:01,621 - utils - INFO - Stopped recording
+2025-07-11 21:05:01,700 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 21:05:01,701 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 21:05:01,701 - utils - INFO - No matching speaker found
+2025-07-11 21:05:17,420 - utils - INFO - Started recording
+2025-07-11 21:05:20,480 - utils - INFO - Stopped recording
+2025-07-11 21:05:20,553 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 21:05:20,554 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 21:05:20,554 - utils - INFO - No matching speaker found
+2025-07-11 21:06:10,144 - utils - INFO - Started recording
+2025-07-11 21:06:13,200 - utils - INFO - Stopped recording
+2025-07-11 21:06:13,278 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 21:06:13,280 - utils - INFO - Saved embedding to C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-11 21:06:13,282 - utils - INFO - Saved users data
+2025-07-11 21:06:13,282 - utils - INFO - Added new user: bharat
+2025-07-11 21:06:21,128 - utils - INFO - Started recording
+2025-07-11 21:06:24,188 - utils - INFO - Stopped recording
+2025-07-11 21:06:24,260 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 21:06:24,261 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 21:06:24,272 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-11 21:06:24,272 - utils - INFO - Identified speaker: bharat (similarity: 0.88)
+2025-07-11 21:06:30,582 - utils - INFO - Started recording
+2025-07-11 21:06:33,639 - utils - INFO - Stopped recording
+2025-07-11 21:06:33,706 - utils - INFO - Successfully extracted voice embedding
+2025-07-11 21:06:33,707 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\jugal.npy
+2025-07-11 21:06:33,707 - utils - INFO - Loaded embedding from C:\Users\hp\PycharmProjects\pythonProject\voice metcher\data\voiceprints\bharat.npy
+2025-07-11 21:06:33,708 - utils - INFO - Identified speaker: bharat (similarity: 0.91)
+2025-07-11 21:06:59,605 - utils - INFO - Saved users data
+2025-07-11 21:06:59,606 - utils - INFO - Removed user: bharat
